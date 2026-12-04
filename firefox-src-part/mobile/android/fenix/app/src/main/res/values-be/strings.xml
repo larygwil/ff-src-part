@@ -2427,7 +2427,7 @@
     %1$.1f is the data remaining in GB (for example "8.3").
     %2$.1f is the total monthly allowance in GB (for example "50.0").
   -->
-  <string name="ip_protection_data_limit_value">Засталося %1$.1f ГБ з %2$.1f ГБ</string>
+  <string name="ip_protection_data_limit_value" tools:ignore="UnusedResources">Засталося %1$.1f ГБ з %2$.1f ГБ</string>
   <!-- Header for the browser VPN `location` section -->
   <string name="ip_protection_location_section">Месцазнаходжанне</string>
   <!-- Label for the recommended automatic location option on the browser VPN settings screen -->
@@ -2798,7 +2798,11 @@
   <string name="radio_preference_info_content_description">Пстрыкніце, каб атрымаць падрабязнасці</string>
   <!-- Content description for the action bar "up" button -->
   <string name="action_bar_up_description">Перайсці ўверх</string>
-  <!-- Header text for the Stories screen. -->
+  <!--
+    Pocket recommended stories
+
+    Header text for the Stories screen.
+  -->
   <string name="stories_screen_text_news">Навіны</string>
   <!-- Text indicating that the Pocket story that also displays this text is a sponsored story by other 3rd party entity. -->
   <string name="pocket_stories_sponsor_indication">Спонсарскі</string>

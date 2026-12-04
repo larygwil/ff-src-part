@@ -3109,7 +3109,7 @@
     %1$.1f is the data remaining in GB (for example "8.3").
     %2$.1f is the total monthly allowance in GB (for example "50.0").
   -->
-  <string name="ip_protection_data_limit_value">%1$.1f GB af %2$.1f GB tilbage</string>
+  <string name="ip_protection_data_limit_value" tools:ignore="UnusedResources">%1$.1f GB af %2$.1f GB tilbage</string>
   <!--
     Text shown below the data usage bar describing when the monthly allowance resets.
     %1$.0f is the total monthly data allowance in GB (for example "50").
@@ -3613,7 +3613,11 @@
     Header text for a section on the home screen.
   -->
   <string name="pocket_stories_header_2">Historier</string>
-  <!-- Header text for the Stories screen. -->
+  <!--
+    Pocket recommended stories
+
+    Header text for the Stories screen.
+  -->
   <string name="stories_screen_text_news">Nyheder</string>
   <!--
     Context description text for the "Discover more" button in the stories home screen section
