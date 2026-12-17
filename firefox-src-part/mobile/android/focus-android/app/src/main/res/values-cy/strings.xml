@@ -129,6 +129,11 @@
   -->
   <string name="preference_search_summary">Gosod y rhagosodiad, awtogwblhau</string>
   <!--
+    Preference summary for settings related to accessibility for web content,
+    including display font size and page zoom level.
+  -->
+  <string name="preference_accessibility_summary">Maint y ffont, chwyddo</string>
+  <!--
     Preference category description for settings screen for settings related to Mozilla
 
     About the app and help are links that are inside this menu
@@ -306,6 +311,8 @@
   <string name="search_add_error_duplicate_name">Mae peiriant chwilio sydd wedi ei osod eisoes yn defnyddio\'r enw yna.</string>
   <string name="search_add_error_empty_search">Rhowch linyn chwilio</string>
   <string name="search_add_error_format">Gwiriwch fod y llinyn chwilio yn cyfateb i fformat Enghraifft</string>
+  <!-- Preference category for Accessibility settings -->
+  <string name="preference_category_accessibility">Hygyrchedd</string>
   <!--
     Content description (not visible, for screen readers etc.): Clicking on the website overlay
     while in typing mode will dismiss and go back to the browser. This text will be read when the
@@ -416,15 +423,6 @@
     item in the list of browsers. Clicking it will open the app store installed on the device (usually that's Google Play).
   -->
   <string name="download_firefox" tools:ignore="BrandUsage">Llwytho Firefox i Lawr</string>
-  <!--
-    Text shown in Security Information Popup
-
-    %1$s will be replaced with the organization for which the certificate
-    used by the site was issued. For example, the certificate in use by
-    the site https://eidas.ec.europa.eu/ was issued to "The European
-    Commission".
-  -->
-  <string name="qualified_identity">Tystysgrif wedi\'i ryddhau i: %1$s</string>
   <!--
     Text shown in Security Information Popup
 
