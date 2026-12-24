@@ -1211,6 +1211,12 @@
   <string name="preferences_enable_sync_summary_sync_enabled">داده یل ایسا لادراری گرؽڌه وابین وو من دسگایل هوم گوم وابیڌه من دسرس هڌ.</string>
   <!-- Preference summary for the toggle that turns sync on or off for the device, shown when sync is off. It explains where synced data comes from. -->
   <string name="preferences_enable_sync_summary_sync_disabled_2">هونی داده یل زفت وابیڌه من هساو ایسا ن و کار اگره.</string>
+  <!-- Title of the confirmation dialog for turning sync off on the current device. -->
+  <string name="preferences_turn_off_sync_dialog_title">هوم گوم کردن من ای دسگا قیر فعال بۊ؟</string>
+  <!-- Message shown before turning sync off on the current device. -->
+  <string name="preferences_turn_off_sync_dialog_message">داده یل ای دسگا وا هساو ایسا هوم گوم نؽبۊوه. هیچ داده‌ای پاک نؽبۊوه.</string>
+  <!-- Button that confirms turning sync off on the current device. -->
+  <string name="preferences_turn_off_sync_dialog_confirm">کۊر کردن هوم گوم کردن</string>
   <!-- Summary for the sync preference category. -->
   <string name="preferences_sync_category_summary">دؽوۉداری هوم گوم کردنا من پوی دسگایل منپیز وابیڌه ایسا</string>
   <!-- Summary for the sync preference category, when user has disabled all synchronisation items. -->
@@ -3294,7 +3300,7 @@
   <!-- Description for an unavailable VPN location in the location list. -->
   <string name="ip_protection_location_unavailable_description">مووجۊد نؽ</string>
   <!-- Error message shown when the selected browser VPN location is unavailable. -->
-  <string name="ip_protection_location_unavailable" tools:ignore="UnusedResources">جاگه من دسرس نؽ. جاگه دیری ن پسند کۊنین.</string>
+  <string name="ip_protection_location_unavailable">جاگه من دسرس نؽ. جاگه دیری ن پسند کۊنین.</string>
   <!-- Snackbar (in-app pop-up notification) text shown when the previously selected browser VPN location is unavailable and the recommended location was used instead. -->
   <string name="ip_protection_location_unavailable_recommended_snackbar" tools:ignore="UnusedResources">VPN پسند وابیڌه من دسرس نؽ. و جاگه پؽشنهاڌی منپیز وابیم.</string>
   <!-- Title for the card shown to the user when we are unable to fetch server locations -->
